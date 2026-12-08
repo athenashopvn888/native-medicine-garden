@@ -17,7 +17,8 @@
     "test:nicotine-vapes": "node --test tests/nicotine-vape-landing.test.mjs",
     "test:weed-seo-v2": "node --test tests/weed-seo-v2.test.mjs",
     "test:knowledge-base-v2ss": "node --test tests/knowledge-base-v2ss.test.mjs",
-    "test:pod4-nmg01-seo": "node --test tests/pod4-nmg01-local-seo.test.mjs"
+    "test:pod4-nmg01-seo": "node --test tests/pod4-nmg01-local-seo.test.mjs",
+    "test:delivery-catalog": "node --test tests/delivery-catalog.test.ts"
   },
   "dependencies": {
     "@vercel/blob": "^2.6.1",
