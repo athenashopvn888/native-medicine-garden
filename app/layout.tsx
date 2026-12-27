@@ -1,3 +1,4 @@
+import RefreshStoreMenu from "./components/RefreshStoreMenu";
 import { cigaretteSafeContent, SHOW_CIGARETTES } from "./lib/siteConfig";
 import CigaretteStateProvider from "./components/CigaretteStateProvider";
 import FleetContentProvider from "./components/FleetContentProvider";
@@ -177,6 +178,7 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <RefreshStoreMenu />
         <Link className="deliveryAnnouncement" href="/weed-delivery-toronto">
           EXPLORE WEED DELIVERY
         </Link>

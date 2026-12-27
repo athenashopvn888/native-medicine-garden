@@ -12,6 +12,7 @@ export interface FlowerProduct {
   isSale: boolean;
   thc: string;
   price3g: PricePoint | null;
+  secondPack?: "5g" | "6g";
   price5g: PricePoint | null;
   price14g: PricePoint | null;
   price28g: PricePoint | null;
