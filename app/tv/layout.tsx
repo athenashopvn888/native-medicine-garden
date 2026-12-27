@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 
 const HIDE_SITE_CHROME = `
   .deliveryAnnouncement,
+  [data-sixredleaf-top-banner],
   [data-fleet-homepage-announcement],
   [data-cookie-banner],
   [data-cookieconsent],
