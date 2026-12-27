@@ -153,12 +153,12 @@ export default async function FlowerPage({
   const isTopTier = TOP_TIERS.includes(flower.tier);
 
   // Weight label for 5g column depends on tier
-  const fiveGLabel = isTopTier ? "6g" : "5g";
-  const fiveGGrams = isTopTier ? 6 : 5;
+  const fiveGLabel = flower.secondPack ?? (isTopTier ? "6g" : "5g");
+  const fiveGGrams = fiveGLabel === "6g" ? 6 : 5;
 
   const prices = [
     { label: "3g", grams: 3, p: flower.price3g, promo: "3g bundle pricing" },
-    { label: fiveGLabel, grams: fiveGGrams, p: flower.price5g, promo: isTopTier ? "6g bundle pricing" : null },
+    { label: fiveGLabel, grams: fiveGGrams, p: flower.price5g, promo: fiveGGrams === 6 ? "6g bundle pricing" : null },
     { label: "14g", grams: 14, p: flower.price14g, promo: null },
     { label: "28g", grams: 28, p: flower.price28g, promo: null },
   ].filter((x) => x.p !== null);
