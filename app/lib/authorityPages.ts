@@ -59,6 +59,11 @@ export const AUTHORITY_PAGES = {
     faqs: [
       { q: "Where can I check current cigarette listings?", a: "Use the live cigarette category before visiting because packs and cartons can change." },
       { q: "What ID is required?", a: "Adults 19+ need government-issued photo ID at the counter." },
+      { q: "Where is Native Medicine Garden near Yonge, Bay and Gerrard?", a: "Native Medicine Garden is at 76 Gerrard St W, Toronto, ON, at Gerrard Street West and Bay Street in downtown Toronto, close to Yonge Street and the College–Bay blocks." },
+      { q: "Is the Gerrard & Bay store open 24 hours for cigarette packs and cartons?", a: "Yes. Native Medicine Garden lists open 24 hours, seven days a week, for walk-in visits at 76 Gerrard St W." },
+      { q: "Where can I see live pack and carton prices?", a: "The live cigarette grid on this page and the cigarette menu show current pack and carton names and listed prices from the store menu." },
+      { q: "Can I walk in or use delivery from downtown Toronto?", a: "Yes. Walk in at 76 Gerrard St W, or open the store delivery page for current downtown Toronto delivery details." },
+      { q: "Are cigarettes sold as packs and cartons?", a: "Yes. Cigarette availability is packs and cartons only. Adults 19+ need valid photo ID, and live stock and pricing update from the store menu." },
     ],
   },
   nicotine: {
