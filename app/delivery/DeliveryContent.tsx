@@ -1,5 +1,6 @@
 "use client";
 
+import SodDeliveryScript from "next/script";
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import Navbar from "../components/Navbar";
@@ -186,5 +187,7 @@ export default function DeliveryContent({ initialProducts }: { initialProducts?:
     <NativeMedicineWebChat />
     <NearMeFaq id="delivery-near-me" q={nearMeFaq.delivery!.q} a={nearMeFaq.delivery!.a} />
     <Footer />
+    <div data-sod-nonflower-menu="NM" />
+    <SodDeliveryScript src="https://milestone-1-demo.vercel.app/delivery-nonflower.js" strategy="afterInteractive" />
   </main>;
 }
